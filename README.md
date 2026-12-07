@@ -12,12 +12,6 @@ Follow these steps to run the project locally.
 git clone https://github.com/arnavsharma78/payflow
 ```
 
-Navigate into the cloned project:
-
-```bash
-cd week17_paytm_monorepo
-```
-
 ### 2. Install Dependencies
 
 From the root directory of the project, run:
